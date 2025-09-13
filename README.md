@@ -11,11 +11,6 @@ Criar uma interface de login simples, porém visualmente agradável, aplicando t
 - 💫 Animação com CSS (`@keyframes`)
 - 📱 Layout responsivo
 
-## 🖼️ Preview
-
-![preview](https://via.placeholder.com/800x450?text=Preview+do+Projeto)  
-> *Substitua a imagem acima com um print real do seu projeto ou use GitHub Pages para linkar a versão ao vivo.*
-
 ## 🚀 Tecnologias Utilizadas
 
 - HTML5
